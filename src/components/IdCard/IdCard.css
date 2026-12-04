@@ -32,3 +32,6 @@
 @keyframes sweep{0%,25%{background-position:0 0,120% 0}75%,100%{background-position:0 0,-20% 0}}
 .hint{display:flex;align-items:center;gap:.4rem;margin-top:18px;font-size:.82rem;color:var(--muted)}
 @media(min-width:861px){.stage{width:clamp(250px,calc((100svh - 215px) * .6136),330px)}}
+.top .moeys{width:13cqw;height:17cqw;flex:none;object-fit:contain;filter:drop-shadow(0 0 .6cqw #fff9)}
+.front .top{padding-top:6cqw;padding-bottom:2.5cqw}
+.bottom small{display:block;font-size:2.4cqw;opacity:.75}

@@ -1,8 +1,9 @@
 import { GraduationCap } from 'lucide-react'
+import Timeline from '../../components/Timeline/Timeline.jsx'
 import PageHead from '../../components/PageHead/PageHead.jsx'
 import { about, education, me } from '../../data/data.js'
 import { useLang } from '../../lib/lang.js'
-import { spotlight, useReveal } from '../../lib/effects.js'
+import { useReveal } from '../../lib/effects.js'
 import './About.css'
 
 export default function About() {
@@ -16,15 +17,7 @@ export default function About() {
         <div>{about.map((p, i) => <p key={i} className="reveal" style={{ '--d': `${i * 0.1}s` }}>{t(p)}</p>)}</div>
       </div>
       <h2 className="reveal"><GraduationCap /> {t(['ការសិក្សា', 'Education'])}</h2>
-      <div className="edu">
-        {education.map((e, i) => (
-          <div className="reveal" style={{ '--d': `${i * 0.12}s` }} key={e.y}>
-            <article className="glass" onPointerMove={spotlight}>
-              <b className="grad">{e.y}</b><h3>{t(e.t)}</h3><p>{t(e.o)}</p><span className="tag">{t(e.p)}</span>
-            </article>
-          </div>
-        ))}
-      </div>
+      <Timeline items={education} />
     </main>
   )
 }

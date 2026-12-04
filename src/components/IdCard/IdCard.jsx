@@ -12,7 +12,7 @@ export default function IdCard() {
   const [flip, setFlip] = useState(false)
   const [qr, setQr] = useState('')
   const tilt = useRef(null)
-  useEffect(() => { QRCode.toDataURL(me.github, { margin: 1, width: 320, color: { dark: '#14336b' } }).then(setQr) }, [])
+  useEffect(() => { QRCode.toDataURL(me.telegram, { margin: 1, width: 320, color: { dark: '#14336b' } }).then(setQr) }, [])
 
   const move = (e) => {
     if (e.pointerType !== 'mouse') return
@@ -33,7 +33,7 @@ export default function IdCard() {
           <button className={'card3d' + (flip ? ' flip' : '')} onClick={() => setFlip(!flip)} aria-label="Flip ID card">
             <span className="face front">
               <span className="top">
-                <Mark />
+                <img className="moeys" src="/moeys.png" alt="MoEYS logo" />
                 <span><strong>{me.school[0]}</strong><small>{me.school[1]}</small></span>
               </span>
               <span className="title"><strong>ប័ណ្ណប្រវត្តិរូបសង្ខេប</strong><small>PORTFOLIO ID CARD</small></span>
@@ -46,13 +46,13 @@ export default function IdCard() {
                 <span><em>{t(['សញ្ជាតិ', 'Nationality'])}</em>{t(me.nationality)}</span>
                 <span><em>{t(['ភាសា', 'Languages'])}</em>{t(me.langs)}</span>
               </span>
-              <span className="bottom">{t(me.mission)}</span>
+              <span className="bottom">{t(me.mission)}<small>{t(['ប័ណ្ណផ្ទាល់ខ្លួន មិនមែនប័ណ្ណផ្លូវការ', 'Personal portfolio card, not an official ID'])}</small></span>
               <span className="holo" />
             </span>
             <span className="face back">
               <span className="top"><Mark /><span><strong>{me.km}</strong><small>{me.en}</small></span></span>
-              <span className="qr">{qr && <img src={qr} alt="QR code to GitHub profile" />}</span>
-              <small>{t(['ស្កេនដើម្បីមើល GitHub', 'Scan to open my GitHub'])}</small>
+              <span className="qr">{qr && <img src={qr} alt="QR code to Telegram @chivornkang" />}</span>
+              <small>{t(['ស្កេនដើម្បីផ្ញើសារតាម Telegram', 'Scan to message me on Telegram'])}</small>
               <span className="info">
                 <span><em>Email</em>{me.email}</span>
                 <span><em>{t(['ទូរស័ព្ទ', 'Phone'])}</em>{me.phone}</span>

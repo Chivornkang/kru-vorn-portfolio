@@ -22,9 +22,12 @@ export const about = [
 ]
 
 export const education = [
-  { y: '2021 – 2025', t: ['កុំព្យូទ័រធុរកិច្ច', 'Business Computer'], o: 'Mahasarakham University, Thailand', p: ['អាហារូបករណ៍ពេញលេញ', 'Full scholarship'] },
-  { y: '2016 – 2018', t: ['ការបណ្តុះបណ្តាលគរុកោសល្យ', 'Teacher training'], o: ['មជ្ឈមណ្ឌលគរុកោសល្យ ខេត្តកំពង់ឆ្នាំង', 'Provincial Teacher Training Center, Kampong Chhnang'], p: ['វិធីសាស្ត្របង្រៀន និងការគ្រប់គ្រងថ្នាក់', 'Teaching methods and classroom management'] },
-  { y: '2016', t: ['មធ្យមសិក្សា', 'Secondary education'], o: ['វិទ្យាល័យសូរាម្រិត ខេត្តកំពង់ឆ្នាំង', 'Soramarit High School, Kampong Chhnang'], p: ['បញ្ចប់ការសិក្សា', 'Graduated'] },
+  { d: ['២០២១ – ២០២៥', '2021 – 2025'], t: ['កុំព្យូទ័រធុរកិច្ច', 'Business Computer'], o: ['Mahasarakham Business School សាកលវិទ្យាល័យ Mahasarakham ប្រទេសថៃ', 'Mahasarakham Business School, Mahasarakham University, Thailand'],
+    p: [['ទទួលអាហារូបករណ៍ពេញលេញ', 'Full scholarship'], ['បញ្ចប់ការសិក្សានៅឆ្នាំ២០២៥', 'Graduated in 2025'], ['គម្រោងបញ្ចប់ការសិក្សា៖ Usave (Flutter, SQLite)', 'Graduation project: Usave (Flutter, SQLite)']] },
+  { d: ['២០១៦ – ២០១៨', '2016 – 2018'], t: ['ការបណ្តុះបណ្តាលគរុកោសល្យ', 'Teacher training'], o: ['មជ្ឈមណ្ឌលគរុកោសល្យ ខេត្តកំពង់ឆ្នាំង', 'Provincial Teacher Training Center, Kampong Chhnang'],
+    p: [['វិធីសាស្ត្របង្រៀន', 'Teaching methods'], ['ការគ្រប់គ្រងថ្នាក់រៀន', 'Classroom management']] },
+  { d: ['២០១៦', '2016'], t: ['មធ្យមសិក្សា', 'Secondary education'], o: ['វិទ្យាល័យសូរាម្រិត ខេត្តកំពង់ឆ្នាំង', 'Soramarit High School, Kampong Chhnang'],
+    p: [['បញ្ចប់ការសិក្សានៅឆ្នាំ២០១៦', 'Graduated in 2016']] },
 ]
 
 export const experience = [

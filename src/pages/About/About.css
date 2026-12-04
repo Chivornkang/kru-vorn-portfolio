@@ -9,10 +9,4 @@
 .portrait figcaption small{display:block;font-weight:400;color:var(--muted);font-size:.75rem}
 @keyframes float{50%{transform:translateY(-10px)}}
 .about h2{display:flex;align-items:center;gap:.7rem;margin:72px 0 24px;font-size:1.7rem}
-.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
-.edu>div{display:grid}
-.edu article{position:relative;overflow:hidden;padding:24px;transition:transform .3s}
-.edu article:hover{transform:translateY(-8px)}
-.edu article::after{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(260px at var(--mx,-300px) var(--my,-300px),#60a5fa2e,transparent)}
-.edu b{font-size:1.5rem}.edu h3{margin:4px 0}.edu p{color:var(--muted);font-size:.92rem;margin-bottom:12px}
 @media(max-width:780px){.story{grid-template-columns:1fr;gap:44px}.portrait{max-width:280px;margin:0 auto;width:100%}}

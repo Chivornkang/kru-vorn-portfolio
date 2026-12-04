@@ -33,7 +33,7 @@
 .about-p img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:28px;border:3px solid var(--blue);box-shadow:14px 14px 0 #3b82f633;rotate:-3deg;transition:rotate .4s}
 .about-p img:hover{rotate:0deg}
 .about-p p{margin-bottom:14px;color:var(--muted)}.about-p p.big{color:var(--text);font-size:1.15rem;font-weight:600}
-.about-p ul{display:flex;flex-wrap:wrap;gap:10px}.about-p li{padding:10px 16px;border-radius:16px;font-size:.85rem}.about-p li b{display:block;font-size:1.05rem}
+.edu-p{margin-top:36px}
 .exp-p,.com-p,.skill-p,.con-p{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .exp-p article,.com-p article{padding:24px}
 .exp-p i{display:block;width:12px;height:12px;border-radius:50%;border:2px solid var(--cyan);margin-bottom:12px}
