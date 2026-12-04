@@ -13,12 +13,13 @@ function Stat({ value, label }) {
 
 export default function Hero() {
   const { t } = useLang()
-  const typed = useTyping([t(me.role), t(['អ្នកអភិវឌ្ឍវេបសាយ', 'Web Developer']), t(['អ្នកបង្កើតកម្មវិធី Flutter', 'Flutter App Builder']), t(['អ្នកជំរុញអក្ខរកម្មឌីជីថល', 'Digital Literacy Advocate'])])
+  const typed = useTyping([t(me.role),  t(['ជំរុញអក្ខរកម្មឌីជីថល', 'Digital Literacy Advocate'])])
+  // const typed = useTyping([t(me.role), t(['អ្នកអភិវឌ្ឍវេបសាយ', 'Web Developer']), t(['អ្នកបង្កើតកម្មវិធី Flutter', 'Flutter App Builder']), t(['អ្នកជំរុញអក្ខរកម្មឌីជីថល', 'Digital Literacy Advocate'])])
   const down = () => document.getElementById('overview')?.scrollIntoView({ behavior: 'smooth' })
   return (
     <div className="hero">
       <section className="intro">
-        <p className="pill glass"><i />{t(['ទទួលការងារបង្រៀន ICT និងវេបសាយ', 'Open to teaching, ICT and web work'])}</p>
+        <p className="pill glass"><i />{t(['@chivornkang', '@chivornkang'])}</p>
         <p className="hello">{t(['សួស្តី ខ្ញុំឈ្មោះ', 'Hello, I am'])}</p>
         <h1><span className="grad">{t(me.name)}</span></h1>
         <p className="typed">{typed}<i /></p>

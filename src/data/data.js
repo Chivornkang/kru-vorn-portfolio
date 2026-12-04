@@ -1,7 +1,7 @@
 /* Text pairs are [ខ្មែរ, English]. Edit everything here. */
 export const me = {
   name: ['គាំង ជីវ័ន', 'Kang Chivorn'], km: 'គាំង ជីវ័ន', en: 'KANG CHIVORN',
-  role: ['អ្នកឯកទេស IT និងគ្រូបង្រៀន', 'IT Specialist & Educator'],
+  role: ['គ្រូបង្រៀន និង ICT ប្រចាំសាលា', 'IT Specialist & Educator'],
   born: ['១២ មិថុនា ១៩៩៧', '12 June 1997'], nationality: ['ខ្មែរ', 'Cambodian'],
   langs: ['ខ្មែរ · អង់គ្លេស · ថៃ', 'Khmer · English · Thai'],
   school: ['សាលាបឋមសិក្សាទួលពង្រ', 'Tuol Pongror Primary School'],
@@ -68,8 +68,6 @@ export const contacts = [
   { icon: 'facebook', c: '#1877f2', label: 'Facebook', value: 'chivorn.knag', href: me.facebook },
   { icon: 'mail', c: '#ef4444', label: ['អ៊ីមែល', 'Email'], value: me.email, href: 'mailto:' + me.email },
   { icon: 'phone', c: '#10b981', label: ['ទូរស័ព្ទ', 'Phone'], value: me.phone, href: 'tel:' + me.phone.replace(/\s/g, '') },
-  { icon: 'medium', c: '#64748b', label: 'Medium', value: '@jornvii.it', href: me.medium },
-  { icon: 'github', c: '#8b5cf6', label: 'GitHub', value: 'Chivornkang', href: me.github },
 ]
 
 export const guide = {

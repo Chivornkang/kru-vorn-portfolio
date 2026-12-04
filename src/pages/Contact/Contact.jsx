@@ -30,13 +30,13 @@ export default function Contact() {
             </div>
           ) })}
         </div>
-        <div className="formwrap">
+        {/* <div className="formwrap">
           <form onSubmit={send}>
             <label>{t(['ឈ្មោះរបស់អ្នក', 'Your name'])}<input required value={msg.name} onChange={(e) => setMsg({ ...msg, name: e.target.value })} /></label>
             <label>{t(['សារ', 'Message'])}<textarea required rows="5" value={msg.text} onChange={(e) => setMsg({ ...msg, text: e.target.value })} /></label>
             <button className="btn" type="submit"><Send size={17} /> {t(['ផ្ញើតាមអ៊ីមែល', 'Send by email'])}</button>
           </form>
-        </div>
+        </div> */}
       </div>
     </main>
   )

@@ -36,7 +36,7 @@ export default function IdCard() {
                 <img className="moeys" src="/moeys.png" alt="MoEYS logo" />
                 <span><strong>{me.school[0]}</strong><small>{me.school[1]}</small></span>
               </span>
-              <span className="title"><strong>ប័ណ្ណប្រវត្តិរូបសង្ខេប</strong><small>PORTFOLIO ID CARD</small></span>
+              <span className="title"><strong>ប័ណ្ណប្រវត្តិរូបសង្ខេប</strong><small>Kru ID CARD</small></span>
               <span className="photo"><img src="/photo.jpg" alt={me.en} /></span>
               <span className="name">{me.km}</span>
               <span className="latin">{me.en}</span>

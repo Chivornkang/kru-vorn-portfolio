@@ -13,7 +13,14 @@ export default function Community() {
   const ref = useReveal()
   return (
     <main className="page community" ref={ref}>
-      <PageHead kicker={t(['ការងារស្ម័គ្រចិត្ត', 'Volunteering'])} title={t(['ការងារសហគមន៍', 'Community work'])} lead={t(['ស្ម័គ្រចិត្តបង្រៀន ICT ក្នុងសហគមន៍មូលដ្ឋាន និងបង្រៀនភាសាអង់គ្លេសទៅកាន់កុមារនៅតំបន់ដាច់ស្រយាល', 'Volunteer ICT teaching in my local community since returning from Thailand in 2025.'])} />
+     <PageHead
+        kicker={t(['ការងារស្ម័គ្រចិត្ត', 'Volunteering'])}
+        title={t(['ការងារសហគមន៍', 'Community work'])}
+        lead={t([
+          'គ្រូបង្រៀនស្ម័គ្រចិត្ត ICT ក្នុងសហគមន៍មូលដ្ឋាន និងបង្រៀនភាសាអង់គ្លេសទៅកាន់កុមារនៅតំបន់ដាច់ស្រយាល',
+          'Volunteering to teach ICT in the local community and English to children in remote areas.'
+        ])}
+      />
       {/* <PageHead kicker={t(['ការងារស្ម័គ្រចិត្ត', 'Volunteering'])} title={t(['ការងារសហគមន៍', 'Community work'])} lead={t(['ស្ម័គ្រចិត្តបង្រៀន ICT ក្នុងសហគមន៍មូលដ្ឋាន ចាប់តាំងពីត្រឡប់ពីប្រទេសថៃក្នុងឆ្នាំ២០២៥។', 'Volunteer ICT teaching in my local community since returning from Thailand in 2025.'])} /> */}
       <div className="radar" aria-hidden="true"><i /><i /><i />{ICONS.map((Icon, i) => <span key={i} style={{ '--i': i }}><Icon size={22} /></span>)}<b>V</b></div>
       <div className="topics">
