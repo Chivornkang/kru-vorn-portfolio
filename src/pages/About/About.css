@@ -1,0 +1,18 @@
+.story{display:grid;grid-template-columns:320px 1fr;gap:56px;align-items:start}
+.story p{margin-bottom:18px;font-size:1.05rem}
+.story p:first-child{font-size:1.25rem;font-weight:600}
+.portrait{position:relative}
+.portrait>div{position:relative;padding:3px;border-radius:40% 60% 55% 45%/45% 45% 55% 55%;background:var(--grad);animation:morph 9s ease-in-out infinite alternate}
+.portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:inherit}
+@keyframes morph{50%{border-radius:60% 40% 40% 60%/55% 60% 40% 45%}100%{border-radius:48% 52% 62% 38%/38% 52% 48% 62%}}
+.portrait figcaption{position:absolute;bottom:-14px;right:-8px;padding:.6rem 1.1rem;font-weight:700;background:var(--glass);animation:float 4s ease-in-out infinite}
+.portrait figcaption small{display:block;font-weight:400;color:var(--muted);font-size:.75rem}
+@keyframes float{50%{transform:translateY(-10px)}}
+.about h2{display:flex;align-items:center;gap:.7rem;margin:72px 0 24px;font-size:1.7rem}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.edu>div{display:grid}
+.edu article{position:relative;overflow:hidden;padding:24px;transition:transform .3s}
+.edu article:hover{transform:translateY(-8px)}
+.edu article::after{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(260px at var(--mx,-300px) var(--my,-300px),#60a5fa2e,transparent)}
+.edu b{font-size:1.5rem}.edu h3{margin:4px 0}.edu p{color:var(--muted);font-size:.92rem;margin-bottom:12px}
+@media(max-width:780px){.story{grid-template-columns:1fr;gap:44px}.portrait{max-width:280px;margin:0 auto;width:100%}}

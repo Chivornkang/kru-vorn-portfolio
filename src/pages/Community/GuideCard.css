@@ -1,0 +1,7 @@
+.guide{position:relative;overflow:hidden;display:flex;align-items:center;gap:22px;padding:28px;margin-top:22px}
+.guide::before{content:'';position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(#4285f4 25%,#ea4335 0 50%,#fbbc04 0 75%,#34a853 0)}
+.guide>div{flex:1}.guide p{color:var(--muted)}
+.pin{display:grid;place-items:center;width:68px;height:68px;flex:none;border-radius:50% 50% 50% 4px;rotate:-45deg;background:#ea4335;color:#fff;animation:hop 2.2s ease-in-out infinite}
+.pin svg{rotate:45deg}
+@keyframes hop{50%{translate:0 -9px}}
+@media(max-width:720px){.guide{flex-direction:column;text-align:center}}

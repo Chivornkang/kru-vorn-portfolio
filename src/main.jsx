@@ -1,0 +1,10 @@
+import { createRoot } from 'react-dom/client'
+import '@fontsource/kantumruy-pro/400.css'
+import '@fontsource/kantumruy-pro/600.css'
+import '@fontsource/kantumruy-pro/700.css'
+import '@fontsource/moul/400.css'
+import '@fontsource/space-grotesk/500.css'
+import '@fontsource/space-grotesk/700.css'
+import App from './App.jsx'
+import './styles/base.css'
+createRoot(document.getElementById('root')).render(<App />)

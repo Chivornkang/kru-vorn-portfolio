@@ -1,0 +1,2 @@
+import { School, Wallet, BookOpen, MapPinned, Code2, Smartphone, Database, Monitor, PenTool, Sparkles, Mail, Phone, Send, Facebook, Github, NotebookPen, MapPin } from 'lucide-react'
+export const ICONS = { school: School, wallet: Wallet, book: BookOpen, map: MapPinned, code: Code2, mobile: Smartphone, data: Database, it: Monitor, design: PenTool, ai: Sparkles, mail: Mail, phone: Phone, telegram: Send, facebook: Facebook, github: Github, medium: NotebookPen, guide: MapPin }

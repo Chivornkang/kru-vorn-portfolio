@@ -1,0 +1,21 @@
+.project{position:relative;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;margin-bottom:30px}
+.project::after{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(340px at var(--mx,-400px) var(--my,-400px),color-mix(in srgb,var(--b) 18%,transparent),transparent)}
+.shot{position:relative;min-height:300px;display:grid;place-items:center;padding:34px;background:linear-gradient(135deg,var(--a),var(--b));overflow:hidden;perspective:900px}
+.shot::before{content:'';position:absolute;width:140%;aspect-ratio:1;background:repeating-radial-gradient(circle,#ffffff22 0 1px,transparent 1px 34px);animation:zoom 9s linear infinite alternate}
+@keyframes zoom{to{transform:scale(1.35) translate(8%,5%)}}
+.window{position:relative;width:100%;max-width:340px;border-radius:14px;overflow:hidden;background:#0b1224;color:#fff;box-shadow:0 30px 60px #0006;transform:rotateY(14deg) rotateX(6deg);transition:transform .6s}
+.project:hover .window{transform:scale(1.05)}
+.bar{display:flex;gap:6px;padding:10px 12px;background:#ffffff14}.bar i{width:9px;height:9px;border-radius:50%;background:#ffffff66}
+.screen{display:grid;justify-items:center;gap:10px;padding:26px}
+.screen span{height:9px;width:90%;border-radius:9px;background:linear-gradient(90deg,#ffffff14,#ffffff55,#ffffff14);background-size:200% 100%;animation:load 2.2s linear infinite}
+.screen span:nth-of-type(2){width:70%}.screen span:nth-of-type(3){width:50%}
+@keyframes load{to{background-position:-200% 0}}
+.text{padding:32px;display:flex;flex-direction:column;align-items:flex-start}
+.num{font-size:.9rem;color:var(--muted)}
+.text h2{font-size:1.65rem;line-height:1.35}.sub{color:var(--cyan);font-weight:600;margin-bottom:10px}
+.tech{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.text .btn{position:relative;z-index:1;margin-top:auto}
+@media(max-width:780px){.project{grid-template-columns:1fr}.shot{min-height:230px}.text{padding:24px}}
+.screen img{width:84px;height:84px;object-fit:contain}
+.feat{margin-top:12px;font-size:.92rem;color:var(--muted)}
+.feat li::before{content:'✓';color:var(--cyan);font-weight:700;margin-right:.6rem}

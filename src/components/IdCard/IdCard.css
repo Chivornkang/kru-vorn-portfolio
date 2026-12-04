@@ -1,0 +1,34 @@
+.lanyard{display:flex;flex-direction:column;align-items:center;transform-origin:50% -80px;animation:swing 3.2s cubic-bezier(.3,.6,.4,1)}
+@keyframes swing{0%{transform:translateY(-120px) rotate(-9deg);opacity:0}25%{transform:rotate(7deg);opacity:1}45%{transform:rotate(-4deg)}65%{transform:rotate(2deg)}82%{transform:rotate(-1deg)}100%{transform:none}}
+.strap{width:30px;height:70px;margin-top:-70px;mask-image:linear-gradient(transparent,#000 40%);background:linear-gradient(90deg,#0e2552,#1d4ed8,#0e2552);display:flex;justify-content:center;overflow:hidden}
+.strap span{writing-mode:vertical-rl;font-size:.55rem;letter-spacing:.25em;color:#ffffffaa;white-space:nowrap}
+.clip{width:44px;height:30px;border-radius:6px 6px 10px 10px;background:linear-gradient(#f8fafc,#94a3b8 60%,#e2e8f0);box-shadow:0 4px 10px #0006;z-index:2;margin-bottom:-12px}
+.stage{perspective:1100px;width:min(330px,86vw);aspect-ratio:54/88;container-type:inline-size}
+.tilt{width:100%;height:100%;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .18s ease-out}
+.card3d{position:relative;width:100%;height:100%;padding:0;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.3,.9,.3,1.1);font-size:4.7cqw;line-height:1.5}
+.card3d.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;overflow:hidden;border-radius:6cqw;background:radial-gradient(circle at 100% 30%,#dbeafe,transparent 45%),radial-gradient(circle at 0 75%,#e0f2fe,transparent 45%),#fdfdff;color:#14336b;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 30px 70px #000a,0 0 0 1px #ffffff55;font-family:'Space Grotesk','Kantumruy Pro',sans-serif}
+.back{transform:rotateY(180deg)}
+.top{align-self:stretch;display:flex;align-items:center;gap:3cqw;padding:7cqw 5cqw 4cqw;background:linear-gradient(120deg,#0f2a5e,#1b458f);color:#fff;border-bottom:1.2cqw solid #f5b942;text-align:left}
+.top .mark{width:13cqw;height:13cqw;flex:none;border-radius:3.5cqw;box-shadow:0 0 0 .5cqw #ffffff40}
+.top span{display:grid}.top strong{font:400 4.3cqw/1.9 'Moul','Kantumruy Pro',serif}.top small{font-size:3.1cqw;opacity:.8}
+.title{display:grid;justify-items:center;margin-top:2.5cqw}
+.title strong{font:400 5cqw/1.9 'Moul','Kantumruy Pro',serif}
+.title small{font-size:2.9cqw;letter-spacing:.32em;color:#64748b}
+.photo{width:43cqw;aspect-ratio:3/4;margin-top:2.5cqw;border:.8cqw solid #1b458f;border-radius:2.5cqw;overflow:hidden;background:#3b9ae8}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.name{font:400 6.6cqw/1.9 'Moul','Kantumruy Pro',serif;margin-top:1cqw}
+.latin{font-weight:700;font-size:3.6cqw;letter-spacing:.18em;margin-top:-1cqw}
+.role{color:#c0262d;font-weight:700;font-size:4.1cqw}
+.info{align-self:stretch;display:grid;margin:2cqw 7cqw 0;border-top:.3cqw dashed #94a3b8;padding-top:1.5cqw;font-size:3.35cqw;line-height:1.85;color:#1e293b}
+.info>span{display:flex;justify-content:space-between;gap:3cqw;text-align:right;font-weight:600}
+.info em{font-style:normal;font-weight:400;color:#64748b}
+.bottom{margin-top:auto;align-self:stretch;background:#14336b;color:#fff;font-size:3.1cqw;padding:2.4cqw 3cqw;text-align:center}
+.qr{width:56cqw;height:56cqw;margin:8cqw 0 2cqw;padding:2.5cqw;background:#fff;border:.6cqw solid #1b458f;border-radius:4cqw}
+.qr img{width:100%;display:block}
+.back>small{font-size:3.4cqw;color:#64748b;margin-bottom:4cqw}
+.bars{width:70cqw;height:10cqw;margin-top:6cqw;background:repeating-linear-gradient(90deg,#14336b 0 .6cqw,transparent .6cqw 1.4cqw,#14336b 1.4cqw 1.7cqw,transparent 1.7cqw 2.8cqw,#14336b 2.8cqw 4cqw,transparent 4cqw 4.8cqw)}
+.holo{position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:.35;background:radial-gradient(circle at var(--gx,50%) var(--gy,0%),#fff0,#a5b4fc33 40%,#fff0 60%),linear-gradient(115deg,transparent 35%,#67e8f966 45%,#f0abfc66 52%,#fde68a55 58%,transparent 68%);background-size:100% 100%,300% 100%;animation:sweep 5s ease-in-out infinite}
+@keyframes sweep{0%,25%{background-position:0 0,120% 0}75%,100%{background-position:0 0,-20% 0}}
+.hint{display:flex;align-items:center;gap:.4rem;margin-top:18px;font-size:.82rem;color:var(--muted)}
+@media(min-width:861px){.stage{width:clamp(250px,calc((100svh - 215px) * .6136),330px)}}
