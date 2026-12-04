@@ -26,7 +26,7 @@ export default function IdCard() {
 
   return (
     <div className="lanyard">
-      <div className="strap"><span>CHIVORN · CHIVORN · CHIVORN</span></div>
+      <div className="strap"><span>CHIVORN·CHIVORN·CHIVORN</span></div>
       <div className="clip" />
       <div className="stage" onPointerMove={move} onPointerLeave={leave}>
         <div className="tilt" ref={tilt}>
@@ -66,7 +66,7 @@ export default function IdCard() {
           </button>
         </div>
       </div>
-      <p className="hint"><RotateCw size={14} /> {t(['ចុចលើប័ណ្ណដើម្បីត្រឡប់', 'Tap the card to flip'])}</p>
+      {/* <p className="hint"><RotateCw size={14} /> {t(['ចុចលើប័ណ្ណដើម្បីត្រឡប់', 'Tap the card to flip'])}</p> */}
     </div>
   )
 }
