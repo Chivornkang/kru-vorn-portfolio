@@ -10,16 +10,30 @@ export const me = {
   mission: ['កសាងបច្ចេកវិទ្យា ពង្រឹងការអប់រំ', 'Building Technology, Empowering Education.'],
 }
 
+
 export const about = [
-  ['ខ្ញុំជាអ្នកឯកទេស IT និងគ្រូបង្រៀនមកពីប្រទេសកម្ពុជា មានផ្ទៃខាងក្រោយផ្នែកកុំព្យូទ័រធុរកិច្ច។ ការងាររបស់ខ្ញុំរួមបញ្ចូលការបង្រៀន បច្ចេកវិទ្យាព័ត៌មាន សេវាសហគមន៍ និងការអភិវឌ្ឍកម្មវិធី។',
-    'I am an IT specialist and educator from Cambodia with a background in Business Computer. My work combines teaching, information technology, community service and software development.'],
-  ['ខ្ញុំចាប់ផ្តើមបង្រៀននៅខែតុលា ឆ្នាំ២០១៨ នៅសាលាបឋមសិក្សាប្រឡាយមាស ខេត្តកំពង់ឆ្នាំង ដែលជាសហគមន៍ជនបទ ហើយបានណែនាំសិស្ស និងអ្នកភូមិអំពីមូលដ្ឋានកុំព្យូទ័រ Microsoft Word និងអ៊ីនធឺណិត។',
-    'I began teaching in October 2018 at Pralay Meas Primary School in Kampong Chhnang, a rural community, where I also introduced students and neighbours to computer basics, Microsoft Word and the internet.'],
-  ['ក្នុងឆ្នាំ២០២១ ខ្ញុំទទួលបានអាហារូបករណ៍ពេញលេញ ទៅសិក្សានៅ Mahasarakham Business School សាកលវិទ្យាល័យ Mahasarakham ប្រទេសថៃ ហើយបញ្ចប់ការសិក្សានៅឆ្នាំ២០២៥។',
-    'In 2021 I received a full scholarship to study at Mahasarakham Business School, Mahasarakham University in Thailand, and graduated in 2025.'],
-  ['ខ្ញុំជឿថាបច្ចេកវិទ្យាគួរតែអនុវត្តបាន ងាយស្រួលប្រើ និងមានប្រយោជន៍សម្រាប់មនុស្សគ្រប់គ្នា ជាពិសេសនៅតំបន់ក្រៅទីក្រុង។',
-    'I believe technology should be practical, accessible and useful to everyone, especially outside the cities.'],
-]
+  [
+    'សួស្តី! ខ្ញុំឈ្មោះ គាំង ជីវ័ន ។ បច្ចុប្បន្ន ខ្ញុំជាគ្រូបង្រៀនបឋមសិក្សា និងជាអ្នកប្រកបការងារផ្នែកព័ត៌មានវិទ្យា និងរចនាក្រាហ្វិកឯករាជ្យ។ ខ្ញុំបានបញ្ចប់ការសិក្សាថ្នាក់បរិញ្ញាបត្រផ្នែកកុំព្យូទ័រធុរកិច្ចពីសាកលវិទ្យាល័យ Mahasarakham ប្រទេសថៃ។ ខ្ញុំចូលចិត្តស្វែងយល់អំពីបច្ចេកវិទ្យា បង្កើតកម្មវិធី និងស្វែងរកដំណោះស្រាយថ្មីៗ ដើម្បីធ្វើឱ្យការងារប្រចាំថ្ងៃកាន់តែមានប្រសិទ្ធភាព។',
+    'Hello! My name is KANG CHIVORN, and I am from Cambodia. I am currently a primary school teacher with a strong passion for information technology and freelance graphic design. I hold a Bachelor’s degree in Business Computer from Mahasarakham University in Thailand. I enjoy exploring new technologies, developing software, and finding creative solutions that make everyday work easier and more efficient.'
+  ],
+  [
+    'ដំណើររបស់ខ្ញុំក្នុងវិស័យអប់រំបានចាប់ផ្តើមនៅខែតុលា ឆ្នាំ២០១៨ នៅសាលាបឋមសិក្សាប្រឡាយមាស ខេត្តកំពង់ឆ្នាំង។ ក្រៅពីការបង្រៀន ខ្ញុំក៏បានចែករំលែកចំណេះដឹងអំពីកុំព្យូទ័រ Microsoft Word និងការប្រើប្រាស់អ៊ីនធឺណិតដល់សិស្ស និងសមាជិកសហគមន៍ផងដែរ។ បទពិសោធន៍នេះបានធ្វើឱ្យខ្ញុំយល់ថា ការអប់រំ និងបច្ចេកវិទ្យាអាចជួយបង្កើតឱកាសថ្មីៗសម្រាប់មនុស្សនៅក្នុងសហគមន៍បាន។',
+    'My journey in education began in October 2018 at Pralay Meas Primary School in Kampong Chhnang, Cambodia. Beyond teaching, I have also shared basic computer skills, Microsoft Word, and internet knowledge with students and members of the local community. This experience has shown me how education and technology can create new opportunities, especially for people in rural communities.'
+  ],
+  [
+    'នៅឆ្នាំ២០២១ ខ្ញុំទទួលបានអាហារូបករណ៍ពេញលេញ ដើម្បីបន្តការសិក្សានៅ Mahasarakham Business School នៃសាកលវិទ្យាល័យ Mahasarakham ប្រទេសថៃ។ ក្នុងអំឡុងពេលសិក្សា ខ្ញុំបានពង្រឹងចំណេះដឹងផ្នែកកុំព្យូទ័រ ការគ្រប់គ្រងប្រព័ន្ធ និងការអភិវឌ្ឍន៍កម្មវិធី ហើយបានបញ្ចប់ការសិក្សាថ្នាក់បរិញ្ញាបត្រនៅឆ្នាំ២០២៥។',
+    'In 2021, I was awarded a full scholarship to pursue my studies at Mahasarakham Business School, Mahasarakham University, in Thailand. During my studies, I strengthened my knowledge of computing, system management, and software development. I successfully graduated with my bachelor’s degree in 2025.'
+  ],
+  [
+    'ក្រៅពីការងារបង្រៀន ខ្ញុំក៏ចូលរួមក្នុងការងារស្ម័គ្រចិត្ត និងគម្រោងឌីជីថលផ្សេងៗ ដូចជាការរៀបចំឯកសាររដ្ឋបាល ការចែករំលែកចំណេះដឹងបច្ចេកវិទ្យា និងការជួយបញ្ចូលទីតាំងសហគមន៍ទៅក្នុងផែនទីឌីជីថល ដូចជា Google Maps និង Petal Maps។ ខ្ញុំក៏ចូលចិត្តបង្កើតគម្រោងកម្មវិធី និងឧបករណ៍ឌីជីថលដែលអាចដោះស្រាយបញ្ហាជាក់ស្តែងបាន។',
+    'Beyond teaching, I take part in volunteer activities and digital projects, including administrative document management, sharing technology knowledge, and helping local communities become more visible on digital maps such as Google Maps and Petal Maps. I also enjoy building software projects and digital tools that solve real-world problems.'
+  ],
+  [
+    'ខ្ញុំជឿថា បច្ចេកវិទ្យាមិនគួរមានត្រឹមតែសម្រាប់អ្នកដែលរស់នៅក្នុងទីក្រុង ឬអ្នកដែលមានធនធានច្រើននោះទេ។ វាគួរតែមានភាពងាយស្រួលក្នុងការប្រើប្រាស់ និងអាចផ្តល់អត្ថប្រយោជន៍ដល់មនុស្សគ្រប់គ្នា។ គោលបំណងរបស់ខ្ញុំគឺបន្តរៀន អភិវឌ្ឍជំនាញ និងប្រើប្រាស់ចំណេះដឹងដែលខ្ញុំមាន ដើម្បីភ្ជាប់ការអប់រំជាមួយបច្ចេកវិទ្យា និងរួមចំណែកដល់ការអភិវឌ្ឍសហគមន៍របស់ខ្ញុំ។',
+    'I believe technology should not be limited to people living in cities or those with greater resources. It should be accessible, easy to use, and beneficial to everyone. My goal is to keep learning, improving my skills, and using what I know to connect education with technology and contribute to the development of my community.'
+  ],
+];
+
 
 export const education = [
   { d: ['២០២១ – ២០២៥', '2021 – 2025'], t: ['កុំព្យូទ័រធុរកិច្ច', 'Business Computer'], o: ['Mahasarakham Business School សាកលវិទ្យាល័យ Mahasarakham ប្រទេសថៃ', 'Mahasarakham Business School, Mahasarakham University, Thailand'],
