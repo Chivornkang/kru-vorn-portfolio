@@ -42,7 +42,7 @@ export default function IdCard() {
               <span className="latin">{me.en}</span>
               <span className="role">{t(me.role)}</span>
               <span className="info">
-                <span><em>{t(['ថ្ងៃកំណើត', 'Born'])}</em>{t(me.born)}</span>
+                {/* <span><em>{t(['ថ្ងៃកំណើត', 'Born'])}</em>{t(me.born)}</span> */}
                 <span><em>{t(['សញ្ជាតិ', 'Nationality'])}</em>{t(me.nationality)}</span>
                 <span><em>{t(['ភាសា', 'Languages'])}</em>{t(me.langs)}</span>
               </span>
