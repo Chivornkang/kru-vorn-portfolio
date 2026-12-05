@@ -13,19 +13,19 @@ export const me = {
 
 export const about = [
   [
-    'សួស្តី! ខ្ញុំឈ្មោះ គាំង ជីវ័ន។ បច្ចុប្បន្ន ខ្ញុំជាគ្រូបង្រៀនបឋមសិក្សា និងក្រៅពីនេះខ្ញុំក៏ជាអ្នកប្រកបការងារផ្នែកព័ត៌មានវិទ្យា រចនាក្រាហ្វិកកាត់តរូប ជាអ្នកថតរូបម្នាក់ផងដែរ។ ខ្ញុំបានបញ្ចប់ការសិក្សាថ្នាក់បរិញ្ញាបត្រផ្នែកកុំព្យូទ័រធុរកិច្ចពីសាកលវិទ្យាល័យមហាសារ៉ាខាម ប្រទេសថៃ។ ខ្ញុំចូលចិត្តស្វែងយល់អំពីបច្ចេកវិទ្យាថ្មីៗ បង្កើតកម្មវិធី និងស្វែងរកដំណោះស្រាយថ្មីៗដោយប្រើបច្ចេកវិទ្យាថ្មីៗ ដើម្បីធ្វើឱ្យការងារប្រចាំថ្ងៃកាន់តែមានប្រសិទ្ធភាព។',
-    'Hello! My name is Kiang Chivorn. I am currently a primary school teacher, and I also work in IT, graphic design, photo editing, and photography. I hold a Bachelor’s degree in Business Computer from Mahasarakham University in Thailand. I enjoy exploring emerging technologies, developing applications, and finding innovative tech-driven solutions to make daily work more efficient.'
+    'សួស្តី! ខ្ញុំឈ្មោះ គាំង ជីវ័ន។ បច្ចុប្បន្ន ខ្ញុំជាគ្រូបង្រៀនបឋមសិក្សា និងក្រៅពីនេះខ្ញុំក៏ជាអ្នកប្រកបការងារផ្នែកព័ត៌មានវិទ្យា រចនារូបភាព និង ជាអ្នកថតរូបម្នាក់ផងដែរ។  ខ្ញុំចូលចិត្តស្វែងយល់អំពីបច្ចេកវិទ្យាថ្មីៗ អភិវឌ្ឍន៍កម្មវិធី និងស្វែងរកដំណោះស្រាយថ្មីៗដោយប្រើបច្ចេកវិទ្យាថ្មីៗ ដើម្បីធ្វើឱ្យការងារប្រចាំថ្ងៃកាន់តែមានប្រសិទ្ធភាព។',
+    'Hello! My name is Kiang Chivorn. I am currently a primary school teacher, and I also work in IT, designer, and photographyer. I love to exploring emerging technologies, developing applications, and finding innovative tech-driven solutions to make daily work more efficient.'
   ],
   [
-    'ដំណើររបស់ខ្ញុំក្នុងវិស័យអប់រំបន្ទាប់ពីបញ្ចប់វគ្គបណ្តុះបណ្តាល នៅសាលាគរុកោសល្យនិងវិក្រិត្យការខេត្តកំពង់ឆ្នាំង ខ្ញុំបានចាប់ផ្តើមអាជីពជាគ្រូបឋមសិក្សានៅឆ្នាំ២០១៨ នៅសាលាបឋមសិក្សាប្រឡាយមាស ខេត្តកំពង់ឆ្នាំង។ ក្រៅពីការបង្រៀន ខ្ញុំក៏បានចែករំលែកចំណេះដឹងអំពីមូលដ្ឋានគ្រឹះកុំព្យូទ័រនិងការប្រើប្រាស់អ៊ីនធឺណិតដល់សិស្ស ក្រុមការងារ និងសហគមន៍ផងដែរ។ បទពិសោធន៍នេះបានធ្វើឱ្យខ្ញុំយល់ថា ការអប់រំ និងបច្ចេកវិទ្យាអាចជួយបង្កើតឱកាសថ្មីៗសម្រាប់មនុស្សនៅក្នុងសហគមន៍បាន។',
-    'My journey in education began after completing my training at the Kampong Chhnang Provincial Teacher Training College. In 2018, I started my career as a primary school teacher at Pralay Meas Primary School in Kampong Chhnang Province. Beyond classroom teaching, I also shared basic computer and internet literacy skills with students, colleagues, and the wider community. This experience taught me that combining education with technology can unlock new opportunities for people in local communities.'
+    'ដំណើររបស់ខ្ញុំក្នុងវិស័យអប់រំបន្ទាប់ពីបញ្ចប់វគ្គបណ្តុះបណ្តាល នៅសាលាគរុកោសល្យនិងវិក្រិត្យការខេត្តកំពង់ឆ្នាំង ខ្ញុំបានចាប់ផ្តើមអាជីពជាគ្រូបឋមសិក្សានៅឆ្នាំ២០១៨ នៅសាលាបឋមសិក្សាប្រឡាយមាស ខេត្តកំពង់ឆ្នាំង។',
+    'My journey in education began after completing my training at the Kampong Chhnang Provincial Teacher Training College. In 2018, I started my career as a primary school teacher at Pralay Meas Primary School in Kampong Chhnang Province. '
   ],
   // [
   //   'នៅឆ្នាំ២០២១ ខ្ញុំទទួលបានអាហារូបករណ៍ពេញលេញ ដើម្បីបន្តការសិក្សានៅមហាវិទ្យាល័យធុរកិច្ច នៃសាកលវិទ្យាល័យមហាសារ៉ាខាម។ ក្នុងអំឡុងពេលសិក្សា ខ្ញុំបានពង្រឹងចំណេះដឹងផ្នែកកុំព្យូទ័រ ការគ្រប់គ្រងប្រព័ន្ធ និងការអភិវឌ្ឍន៍កម្មវិធី ហើយបានបញ្ចប់ការសិក្សាថ្នាក់បរិញ្ញាបត្រនៅឆ្នាំ២០២៥។',
-  //   'In 2021, I was awarded a full scholarship to pursue higher education at the Mahasarakham Business School, Mahasarakham University. During my studies, I strengthened my expertise in computing, systems management, and software development, graduating with my Bachelor’s degree in 2025.'
+  //   'In 2021, I was awarded a full scholarship to pursue higher education at the Mahasarakham Business School, Mahasarakham University. During my studies, I strengthened my expertise in computing, systems management, and software development, graduating with my Bachelor’s degree in 2025.'ក្រៅពីការបង្រៀន ខ្ញុំក៏បានចែករំលែកចំណេះដឹងអំពីមូលដ្ឋានគ្រឹះកុំព្យូទ័រនិងការប្រើប្រាស់អ៊ីនធឺណិតដល់សិស្ស ក្រុមការងារ និងសហគមន៍ផងដែរ។
   // ],
   [
-    'ក្រៅពីការងារបង្រៀន ខ្ញុំក៏ចូលរួមក្នុងការងារស្ម័គ្រចិត្ត និងគម្រោងឌីជីថលផ្សេងៗ ដូចជាការរៀបចំឯកសាររដ្ឋបាល ការចែករំលែកចំណេះដឹងបច្ចេកវិទ្យា និងការជួយបញ្ចូលទីតាំងសហគមន៍ទៅក្នុងផែនទីឌីជីថល ដូចជា Google Maps និង Petal Maps។ ខ្ញុំក៏ចូលចិត្តបង្កើតគម្រោងកម្មវិធី និងឧបករណ៍ឌីជីថលដែលអាចដោះស្រាយបញ្ហាជាក់ស្តែង។',
+    'ក្រៅពីការងារបង្រៀន ខ្ញុំក៏បានចែករំលែកចំណេះដឹងអំពីមូលដ្ឋានគ្រឹះកុំព្យូទ័រនិងការប្រើប្រាស់អ៊ីនធឺណិតដល់សិស្ស ក្រុមការងារ និងសហគមន៍ផងនិងចូលរួមក្នុងការងារស្ម័គ្រចិត្ត និងគម្រោងឌីជីថលផ្សេងៗ ដូចជាការរៀបចំឯកសាររដ្ឋបាល ការចែករំលែកចំណេះដឹងបច្ចេកវិទ្យា និងការជួយបញ្ចូលទីតាំងសហគមន៍ទៅក្នុងផែនទីឌីជីថល ដូចជា Google Maps និង Petal Maps។ ខ្ញុំក៏ចូលចិត្តបង្កើតគម្រោងកម្មវិធី និងឧបករណ៍ឌីជីថលដែលអាចដោះស្រាយបញ្ហាជាក់ស្តែង។',
     'Beyond teaching, I actively participate in volunteer work and digital initiatives, such as organizing administrative documentation, sharing tech knowledge, and adding local community landmarks to digital mapping platforms like Google Maps and Petal Maps. I also enjoy building software projects and digital tools designed to solve real-world problems.'
   ],
   // [
@@ -33,6 +33,8 @@ export const about = [
   //   'I believe technology should not be limited only to those living in major cities or those with abundant resources. Everyone deserves the digital literacy needed to use it, and through widespread knowledge sharing, everyone can benefit equally. My goal is to keep learning, sharpening my skills, and applying what I know to bridge education and technology—contributing to community growth through sharing.'
   // ],
 ];
+
+
 
 
 export const education = [
@@ -77,12 +79,18 @@ export const education = [
 ];
 
 export const experience = [
-  { now: true, d: ['តុលា ២០២៦ – បច្ចុប្បន្ន', 'Oct 2026 – Present'], t: ['គ្រូបង្រៀន និងជំនួយការ IT', 'Teacher and IT Support'], o: ['សាលាបឋមសិក្សាទួលពង្រ', 'Tuol Pongror Primary School'],
-    p: [['គាំទ្រការបង្រៀន និងសកម្មភាពសាលា', 'Support teaching and school activities'], ['ប្រើជំនាញឌីជីថលកែលម្អរដ្ឋបាល និងឯកសារសាលា', 'Improve school administration and document workflows'], ['ជួយគ្រូ និងសហការីប្រើឧបករណ៍ឌីជីថល', 'Help teachers and colleagues with digital tools']] },
-  { d: ['តុលា ២០១៨ – តុលា ២០២៦', 'Oct 2018 – Oct 2026'], t: ['គ្រូបង្រៀន', 'Teacher'], o: ['សាលាបឋមសិក្សាប្រឡាយមាស ខេត្តកំពង់ឆ្នាំង', 'Pralay Meas Primary School, Kampong Chhnang'],
-    p: [['បង្រៀនសិស្ស រួមទាំងភាសាអង់គ្លេស និងកុំព្យូទ័រមូលដ្ឋាន', 'Taught students, including English and basic computing'], ['បង្រៀនកុំព្យូទ័រ Microsoft Word និងអ៊ីនធឺណិត ដល់សិស្ស និងសហគមន៍', 'Taught computers, Microsoft Word and internet use to students and community'], ['គាំទ្ររដ្ឋបាលសាលាតាមរយៈឯកសារឌីជីថល', 'Supported school administration with digital documents']] },
-  { d: ['កាលបរិច្ឆេទនឹងបញ្ជាក់', 'Dates to be confirmed'], t: ['រដ្ឋបាល និងទំនាក់ទំនង', 'Administration and Relations'], o: 'Cambodia Student Media',
-    p: [['គាំទ្រការងាររដ្ឋបាល និងទំនាក់ទំនង', 'Administrative and communication support']] },
+  {
+    now: true, d: ['តុលា ២០២៦ – បច្ចុប្បន្ន', 'Oct 2026 – Present'], t: ['គ្រូបង្រៀន និងជំនួយការ IT', 'Teacher and IT Support'], o: ['សាលាបឋមសិក្សាទួលពង្រ', 'Tuol Pongror Primary School'],
+    p: [['គាំទ្រការបង្រៀន និងសកម្មភាពសាលា', 'Support teaching and school activities'], ['ប្រើជំនាញឌីជីថលកែលម្អរដ្ឋបាល និងឯកសារសាលា', 'Improve school administration and document workflows'], ['ជួយគ្រូ និងសហការីប្រើឧបករណ៍ឌីជីថល', 'Help teachers and colleagues with digital tools']]
+  },
+  {
+    d: ['តុលា ២០១៨ – តុលា ២០២៦', 'Oct 2018 – Oct 2026'], t: ['គ្រូបង្រៀន', 'Teacher'], o: ['សាលាបឋមសិក្សាប្រឡាយមាស ខេត្តកំពង់ឆ្នាំង', 'Pralay Meas Primary School, Kampong Chhnang'],
+    p: [['បង្រៀនសិស្ស រួមទាំងភាសាអង់គ្លេស និងកុំព្យូទ័រមូលដ្ឋាន', 'Taught students, including English and basic computing'], ['បង្រៀនកុំព្យូទ័រ Microsoft Word និងអ៊ីនធឺណិត ដល់សិស្ស និងសហគមន៍', 'Taught computers, Microsoft Word and internet use to students and community'], ['គាំទ្ររដ្ឋបាលសាលាតាមរយៈឯកសារឌីជីថល', 'Supported school administration with digital documents']]
+  },
+  {
+    d: ['កាលបរិច្ឆេទនឹងបញ្ជាក់', 'Dates to be confirmed'], t: ['រដ្ឋបាល និងទំនាក់ទំនង', 'Administration and Relations'], o: 'Cambodia Student Media',
+    p: [['គាំទ្រការងាររដ្ឋបាល និងទំនាក់ទំនង', 'Administrative and communication support']]
+  },
 ]
 
 export const skills = [
@@ -95,18 +103,26 @@ export const skills = [
 ]
 
 export const projects = [
-  { n: 'ClassMN', icon: 'school', c: ['#2563eb', '#22d3ee'], s: ['ប្រព័ន្ធគ្រប់គ្រងសាលារៀន', 'School management system'],
+  {
+    n: 'ClassMN', icon: 'school', c: ['#2563eb', '#22d3ee'], s: ['ប្រព័ន្ធគ្រប់គ្រងសាលារៀន', 'School management system'],
     d: ['កម្មវិធីរដ្ឋបាលសម្រាប់សាលាបឋមសិក្សា។', 'Administration software for primary schools.'],
-    f: [['ព័ត៌មានសិស្ស និងវត្តមាន', 'Student information and attendance'], ['ពិន្ទុប្រចាំខែ និងឆមាស', 'Monthly scores and semester records'], ['ប័ណ្ណសរសើរ សៀវភៅសិក្សា និងនាំចេញឯកសារ', 'Certificates, textbooks and document exports']], tech: ['React', 'JavaScript', 'SQLite'] },
-  { n: 'Usave', icon: 'wallet', logo: '/usave.png', c: ['#047857', '#84cc16'], s: ['គម្រោងបញ្ចប់ការសិក្សា · ហិរញ្ញវត្ថុផ្ទាល់ខ្លួន', 'Graduation project · Personal finance app'],
+    f: [['ព័ត៌មានសិស្ស និងវត្តមាន', 'Student information and attendance'], ['ពិន្ទុប្រចាំខែ និងឆមាស', 'Monthly scores and semester records'], ['ប័ណ្ណសរសើរ សៀវភៅសិក្សា និងនាំចេញឯកសារ', 'Certificates, textbooks and document exports']], tech: ['React', 'JavaScript', 'SQLite']
+  },
+  {
+    n: 'Usave', icon: 'wallet', logo: '/usave.png', c: ['#047857', '#84cc16'], s: ['គម្រោងបញ្ចប់ការសិក្សា · ហិរញ្ញវត្ថុផ្ទាល់ខ្លួន', 'Graduation project · Personal finance app'],
     d: ['កម្មវិធីទូរស័ព្ទជួយកត់ត្រាចំណាយប្រចាំថ្ងៃ ចំណូល ការសន្សំ និងផែនការសន្សំ។', 'A mobile app that helps users record daily expenses, income, savings and saving plans.'],
-    f: [['កត់ត្រាចំណូល និងចំណាយតាមប្រភេទ', 'Income and expenses by category'], ['គោលដៅ និងផែនការសន្សំ', 'Saving goals and plans'], ['របាយការណ៍ និងក្រាហ្វ', 'Reports and charts'], ['ភាសាខ្មែរ អង់គ្លេស និងថៃ', 'Khmer, English and Thai']], tech: ['Flutter', 'Dart', 'SQLite'], link: 'https://github.com/Chivornkang/Usave_Personal_Financial_MobileApp', ll: ['មើលលើ GitHub', 'View on GitHub'] },
-  { n: 'Kru Cover', icon: 'book', c: ['#7c3aed', '#f472b6'], s: ['ជំនួយឯកសាររដ្ឋបាលសម្រាប់គ្រូ', 'Administration document support for teachers'],
+    f: [['កត់ត្រាចំណូល និងចំណាយតាមប្រភេទ', 'Income and expenses by category'], ['គោលដៅ និងផែនការសន្សំ', 'Saving goals and plans'], ['របាយការណ៍ និងក្រាហ្វ', 'Reports and charts'], ['ភាសាខ្មែរ អង់គ្លេស និងថៃ', 'Khmer, English and Thai']], tech: ['Flutter', 'Dart', 'SQLite'], link: 'https://github.com/Chivornkang/Usave_Personal_Financial_MobileApp', ll: ['មើលលើ GitHub', 'View on GitHub']
+  },
+  {
+    n: 'Kru Cover', icon: 'book', c: ['#7c3aed', '#f472b6'], s: ['ជំនួយឯកសាររដ្ឋបាលសម្រាប់គ្រូ', 'Administration document support for teachers'],
     d: ['ជួយគ្រូបង្កើតគម្របសៀវភៅឯកសាររដ្ឋបាល។', 'Helps teachers create covers for their administration document books.'],
-    f: [['គម្របសៀវភៅគ្រូជាភាសាខ្មែរ', 'Khmer teacher book covers'], ['ទំហំ A4 និង A5', 'A4 and A5 sizes'], ['នាំចេញ និងបោះពុម្ព', 'Export and print']], tech: ['React', 'Vite'], link: 'https://kru-cover.vercel.app/', ll: ['បើកវេបសាយ', 'Open live site'] },
-  { n: 'Cambodia Address Code', icon: 'map', c: ['#0369a1', '#38bdf8'], s: ['កម្មវិធី Cambodia Explorer', 'Cambodia Explorer web app'],
+    f: [['គម្របសៀវភៅគ្រូជាភាសាខ្មែរ', 'Khmer teacher book covers'], ['ទំហំ A4 និង A5', 'A4 and A5 sizes'], ['នាំចេញ និងបោះពុម្ព', 'Export and print']], tech: ['React', 'Vite'], link: 'https://kru-cover.vercel.app/', ll: ['បើកវេបសាយ', 'Open live site']
+  },
+  {
+    n: 'Cambodia Address Code', icon: 'map', c: ['#0369a1', '#38bdf8'], s: ['កម្មវិធី Cambodia Explorer', 'Cambodia Explorer web app'],
     d: ['ស្វែងរក និងជ្រើសរើសទីតាំងក្នុងប្រទេសកម្ពុជា តាមរយៈផ្ទាំងឌីជីថលដ៏សាមញ្ញ។', 'Explore and select Cambodian locations through a simple digital interface.'],
-    f: [['រាជធានី ខេត្ត ស្រុក ឃុំ និងភូមិ', 'Provinces, districts, communes and villages']], tech: ['React', 'JavaScript'], link: 'https://cambodia-address-code.vercel.app/', ll: ['បើកវេបសាយ', 'Open live site'] },
+    f: [['រាជធានី ខេត្ត ស្រុក ឃុំ និងភូមិ', 'Provinces, districts, communes and villages']], tech: ['React', 'JavaScript'], link: 'https://cambodia-address-code.vercel.app/', ll: ['បើកវេបសាយ', 'Open live site']
+  },
 ]
 
 export const contacts = [
