@@ -13,36 +13,68 @@ export const me = {
 
 export const about = [
   [
-    'សួស្តី! ខ្ញុំឈ្មោះ គាំង ជីវ័ន ។ បច្ចុប្បន្ន ខ្ញុំជាគ្រូបង្រៀនបឋមសិក្សា និងជាអ្នកប្រកបការងារផ្នែកព័ត៌មានវិទ្យា និងរចនាក្រាហ្វិកឯករាជ្យ។ ខ្ញុំបានបញ្ចប់ការសិក្សាថ្នាក់បរិញ្ញាបត្រផ្នែកកុំព្យូទ័រធុរកិច្ចពីសាកលវិទ្យាល័យ Mahasarakham ប្រទេសថៃ។ ខ្ញុំចូលចិត្តស្វែងយល់អំពីបច្ចេកវិទ្យា បង្កើតកម្មវិធី និងស្វែងរកដំណោះស្រាយថ្មីៗ ដើម្បីធ្វើឱ្យការងារប្រចាំថ្ងៃកាន់តែមានប្រសិទ្ធភាព។',
-    'Hello! My name is KANG CHIVORN, and I am from Cambodia. I am currently a primary school teacher with a strong passion for information technology and freelance graphic design. I hold a Bachelor’s degree in Business Computer from Mahasarakham University in Thailand. I enjoy exploring new technologies, developing software, and finding creative solutions that make everyday work easier and more efficient.'
+    'សួស្តី! ខ្ញុំឈ្មោះ គាំង ជីវ័ន។ បច្ចុប្បន្ន ខ្ញុំជាគ្រូបង្រៀនបឋមសិក្សា និងក្រៅពីនេះខ្ញុំក៏ជាអ្នកប្រកបការងារផ្នែកព័ត៌មានវិទ្យា រចនាក្រាហ្វិកកាត់តរូប ជាអ្នកថតរូបម្នាក់ផងដែរ។ ខ្ញុំបានបញ្ចប់ការសិក្សាថ្នាក់បរិញ្ញាបត្រផ្នែកកុំព្យូទ័រធុរកិច្ចពីសាកលវិទ្យាល័យមហាសារ៉ាខាម ប្រទេសថៃ។ ខ្ញុំចូលចិត្តស្វែងយល់អំពីបច្ចេកវិទ្យាថ្មីៗ បង្កើតកម្មវិធី និងស្វែងរកដំណោះស្រាយថ្មីៗដោយប្រើបច្ចេកវិទ្យាថ្មីៗ ដើម្បីធ្វើឱ្យការងារប្រចាំថ្ងៃកាន់តែមានប្រសិទ្ធភាព។',
+    'Hello! My name is Kiang Chivorn. I am currently a primary school teacher, and I also work in IT, graphic design, photo editing, and photography. I hold a Bachelor’s degree in Business Computer from Mahasarakham University in Thailand. I enjoy exploring emerging technologies, developing applications, and finding innovative tech-driven solutions to make daily work more efficient.'
   ],
   [
-    'ដំណើររបស់ខ្ញុំក្នុងវិស័យអប់រំបានចាប់ផ្តើមនៅខែតុលា ឆ្នាំ២០១៨ នៅសាលាបឋមសិក្សាប្រឡាយមាស ខេត្តកំពង់ឆ្នាំង។ ក្រៅពីការបង្រៀន ខ្ញុំក៏បានចែករំលែកចំណេះដឹងអំពីកុំព្យូទ័រ Microsoft Word និងការប្រើប្រាស់អ៊ីនធឺណិតដល់សិស្ស និងសមាជិកសហគមន៍ផងដែរ។ បទពិសោធន៍នេះបានធ្វើឱ្យខ្ញុំយល់ថា ការអប់រំ និងបច្ចេកវិទ្យាអាចជួយបង្កើតឱកាសថ្មីៗសម្រាប់មនុស្សនៅក្នុងសហគមន៍បាន។',
-    'My journey in education began in October 2018 at Pralay Meas Primary School in Kampong Chhnang, Cambodia. Beyond teaching, I have also shared basic computer skills, Microsoft Word, and internet knowledge with students and members of the local community. This experience has shown me how education and technology can create new opportunities, especially for people in rural communities.'
+    'ដំណើររបស់ខ្ញុំក្នុងវិស័យអប់រំបន្ទាប់ពីបញ្ចប់វគ្គបណ្តុះបណ្តាល នៅសាលាគរុកោសល្យនិងវិក្រិត្យការខេត្តកំពង់ឆ្នាំង ខ្ញុំបានចាប់ផ្តើមអាជីពជាគ្រូបឋមសិក្សានៅឆ្នាំ២០១៨ នៅសាលាបឋមសិក្សាប្រឡាយមាស ខេត្តកំពង់ឆ្នាំង។ ក្រៅពីការបង្រៀន ខ្ញុំក៏បានចែករំលែកចំណេះដឹងអំពីមូលដ្ឋានគ្រឹះកុំព្យូទ័រនិងការប្រើប្រាស់អ៊ីនធឺណិតដល់សិស្ស ក្រុមការងារ និងសហគមន៍ផងដែរ។ បទពិសោធន៍នេះបានធ្វើឱ្យខ្ញុំយល់ថា ការអប់រំ និងបច្ចេកវិទ្យាអាចជួយបង្កើតឱកាសថ្មីៗសម្រាប់មនុស្សនៅក្នុងសហគមន៍បាន។',
+    'My journey in education began after completing my training at the Kampong Chhnang Provincial Teacher Training College. In 2018, I started my career as a primary school teacher at Pralay Meas Primary School in Kampong Chhnang Province. Beyond classroom teaching, I also shared basic computer and internet literacy skills with students, colleagues, and the wider community. This experience taught me that combining education with technology can unlock new opportunities for people in local communities.'
   ],
+  // [
+  //   'នៅឆ្នាំ២០២១ ខ្ញុំទទួលបានអាហារូបករណ៍ពេញលេញ ដើម្បីបន្តការសិក្សានៅមហាវិទ្យាល័យធុរកិច្ច នៃសាកលវិទ្យាល័យមហាសារ៉ាខាម។ ក្នុងអំឡុងពេលសិក្សា ខ្ញុំបានពង្រឹងចំណេះដឹងផ្នែកកុំព្យូទ័រ ការគ្រប់គ្រងប្រព័ន្ធ និងការអភិវឌ្ឍន៍កម្មវិធី ហើយបានបញ្ចប់ការសិក្សាថ្នាក់បរិញ្ញាបត្រនៅឆ្នាំ២០២៥។',
+  //   'In 2021, I was awarded a full scholarship to pursue higher education at the Mahasarakham Business School, Mahasarakham University. During my studies, I strengthened my expertise in computing, systems management, and software development, graduating with my Bachelor’s degree in 2025.'
+  // ],
   [
-    'នៅឆ្នាំ២០២១ ខ្ញុំទទួលបានអាហារូបករណ៍ពេញលេញ ដើម្បីបន្តការសិក្សានៅ Mahasarakham Business School នៃសាកលវិទ្យាល័យ Mahasarakham ប្រទេសថៃ។ ក្នុងអំឡុងពេលសិក្សា ខ្ញុំបានពង្រឹងចំណេះដឹងផ្នែកកុំព្យូទ័រ ការគ្រប់គ្រងប្រព័ន្ធ និងការអភិវឌ្ឍន៍កម្មវិធី ហើយបានបញ្ចប់ការសិក្សាថ្នាក់បរិញ្ញាបត្រនៅឆ្នាំ២០២៥។',
-    'In 2021, I was awarded a full scholarship to pursue my studies at Mahasarakham Business School, Mahasarakham University, in Thailand. During my studies, I strengthened my knowledge of computing, system management, and software development. I successfully graduated with my bachelor’s degree in 2025.'
+    'ក្រៅពីការងារបង្រៀន ខ្ញុំក៏ចូលរួមក្នុងការងារស្ម័គ្រចិត្ត និងគម្រោងឌីជីថលផ្សេងៗ ដូចជាការរៀបចំឯកសាររដ្ឋបាល ការចែករំលែកចំណេះដឹងបច្ចេកវិទ្យា និងការជួយបញ្ចូលទីតាំងសហគមន៍ទៅក្នុងផែនទីឌីជីថល ដូចជា Google Maps និង Petal Maps។ ខ្ញុំក៏ចូលចិត្តបង្កើតគម្រោងកម្មវិធី និងឧបករណ៍ឌីជីថលដែលអាចដោះស្រាយបញ្ហាជាក់ស្តែង។',
+    'Beyond teaching, I actively participate in volunteer work and digital initiatives, such as organizing administrative documentation, sharing tech knowledge, and adding local community landmarks to digital mapping platforms like Google Maps and Petal Maps. I also enjoy building software projects and digital tools designed to solve real-world problems.'
   ],
-  [
-    'ក្រៅពីការងារបង្រៀន ខ្ញុំក៏ចូលរួមក្នុងការងារស្ម័គ្រចិត្ត និងគម្រោងឌីជីថលផ្សេងៗ ដូចជាការរៀបចំឯកសាររដ្ឋបាល ការចែករំលែកចំណេះដឹងបច្ចេកវិទ្យា និងការជួយបញ្ចូលទីតាំងសហគមន៍ទៅក្នុងផែនទីឌីជីថល ដូចជា Google Maps និង Petal Maps។ ខ្ញុំក៏ចូលចិត្តបង្កើតគម្រោងកម្មវិធី និងឧបករណ៍ឌីជីថលដែលអាចដោះស្រាយបញ្ហាជាក់ស្តែងបាន។',
-    'Beyond teaching, I take part in volunteer activities and digital projects, including administrative document management, sharing technology knowledge, and helping local communities become more visible on digital maps such as Google Maps and Petal Maps. I also enjoy building software projects and digital tools that solve real-world problems.'
-  ],
-  [
-    'ខ្ញុំជឿថា បច្ចេកវិទ្យាមិនគួរមានត្រឹមតែសម្រាប់អ្នកដែលរស់នៅក្នុងទីក្រុង ឬអ្នកដែលមានធនធានច្រើននោះទេ។ វាគួរតែមានភាពងាយស្រួលក្នុងការប្រើប្រាស់ និងអាចផ្តល់អត្ថប្រយោជន៍ដល់មនុស្សគ្រប់គ្នា។ គោលបំណងរបស់ខ្ញុំគឺបន្តរៀន អភិវឌ្ឍជំនាញ និងប្រើប្រាស់ចំណេះដឹងដែលខ្ញុំមាន ដើម្បីភ្ជាប់ការអប់រំជាមួយបច្ចេកវិទ្យា និងរួមចំណែកដល់ការអភិវឌ្ឍសហគមន៍របស់ខ្ញុំ។',
-    'I believe technology should not be limited to people living in cities or those with greater resources. It should be accessible, easy to use, and beneficial to everyone. My goal is to keep learning, improving my skills, and using what I know to connect education with technology and contribute to the development of my community.'
-  ],
+  // [
+  //   'ខ្ញុំជឿថា បច្ចេកវិទ្យាមិនគួរមានត្រឹមតែសម្រាប់អ្នកដែលរស់នៅក្នុងទីក្រុង ឬអ្នកដែលមានធនធានច្រើននោះទេ។ មនុស្សគ្រប់ៗគ្នាគួរតែមានចំណេះដឹងក្នុងការប្រើប្រាស់ តាមរយៈការចែករំលែកចំណេះដឹងបច្ចេកវិទ្យាឱ្យបានទូលំទូលាយ ដើម្បីទទួលបានអត្ថប្រយោជន៍ស្មើៗគ្នា។ គោលបំណងរបស់ខ្ញុំគឺបន្តរៀនសូត្រ អភិវឌ្ឍជំនាញ និងប្រើប្រាស់ចំណេះដឹងដែលខ្ញុំមាន ដើម្បីភ្ជាប់ការអប់រំជាមួយបច្ចេកវិទ្យា និងរួមចំណែកដល់ការអភិវឌ្ឍសហគមន៍តាមរយៈការចែករំលែក។',
+  //   'I believe technology should not be limited only to those living in major cities or those with abundant resources. Everyone deserves the digital literacy needed to use it, and through widespread knowledge sharing, everyone can benefit equally. My goal is to keep learning, sharpening my skills, and applying what I know to bridge education and technology—contributing to community growth through sharing.'
+  // ],
 ];
 
 
 export const education = [
-  { d: ['២០២១ – ២០២៥', '2021 – 2025'], t: ['កុំព្យូទ័រធុរកិច្ច', 'Business Computer'], o: ['Mahasarakham Business School សាកលវិទ្យាល័យ Mahasarakham ប្រទេសថៃ', 'Mahasarakham Business School, Mahasarakham University, Thailand'],
-    p: [['ទទួលអាហារូបករណ៍ពេញលេញ', 'Full scholarship'], ['បញ្ចប់ការសិក្សានៅឆ្នាំ២០២៥', 'Graduated in 2025'], ['គម្រោងបញ្ចប់ការសិក្សា៖ Usave (Flutter, SQLite)', 'Graduation project: Usave (Flutter, SQLite)']] },
-  { d: ['២០១៦ – ២០១៨', '2016 – 2018'], t: ['ការបណ្តុះបណ្តាលគរុកោសល្យ', 'Teacher training'], o: ['មជ្ឈមណ្ឌលគរុកោសល្យ ខេត្តកំពង់ឆ្នាំង', 'Provincial Teacher Training Center, Kampong Chhnang'],
-    p: [['វិធីសាស្ត្របង្រៀន', 'Teaching methods'], ['ការគ្រប់គ្រងថ្នាក់រៀន', 'Classroom management']] },
-  { d: ['២០១៦', '2016'], t: ['មធ្យមសិក្សា', 'Secondary education'], o: ['វិទ្យាល័យសូរាម្រិត ខេត្តកំពង់ឆ្នាំង', 'Soramarit High School, Kampong Chhnang'],
-    p: [['បញ្ចប់ការសិក្សានៅឆ្នាំ២០១៦', 'Graduated in 2016']] },
-]
+  {
+    d: ['២០២១ – ២០២៥', '2021 – 2025'],
+    t: ['បរិញ្ញាបត្រផ្នែកកុំព្យូទ័រធុរកិច្ច', 'Bachelor of Business Computer'],
+    o: [
+      'សាលាពាណិជ្ជកម្ម Mahasarakham សាកលវិទ្យាល័យ Mahasarakham ប្រទេសថៃ',
+      'Mahasarakham Business School, Mahasarakham University, Thailand'
+    ],
+    p: [
+      ['ទទួលបានអាហារូបករណ៍ពេញលេញសម្រាប់ការសិក្សា', 'Awarded a full scholarship'],
+      ['បញ្ចប់ការសិក្សាថ្នាក់បរិញ្ញាបត្រនៅឆ្នាំ២០២៥', 'Successfully completed the bachelor’s degree in 2025'],
+      ['សិក្សាផ្នែកបច្ចេកវិទ្យាព័ត៌មាន ការគ្រប់គ្រងធុរកិច្ច និងការអភិវឌ្ឍន៍កម្មវិធី', 'Studied information technology, business management, and software development'],
+      ['គម្រោងបញ្ចប់ការសិក្សា៖ Usave ដោយប្រើ Flutter និង SQLite', 'Graduation project: Usave, developed using Flutter and SQLite']
+    ]
+  },
+  {
+    d: ['២០១៦ – ២០១៨', '2016 – 2018'],
+    t: ['ការបណ្តុះបណ្តាលគរុកោសល្យ', 'Teacher Training'],
+    o: [
+      'មជ្ឈមណ្ឌលគរុកោសល្យខេត្តកំពង់ឆ្នាំង',
+      'Provincial Teacher Training Center, Kampong Chhnang, Cambodia'
+    ],
+    p: [
+      ['សិក្សាអំពីវិធីសាស្ត្របង្រៀន និងការរៀបចំមេរៀន', 'Studied teaching methodologies and lesson planning'],
+      ['ការគ្រប់គ្រងថ្នាក់រៀន និងការរៀបចំបរិយាកាសសិក្សា', 'Classroom management and learning environment development'],
+      ['ការវាយតម្លៃលទ្ធផលសិក្សា និងការតាមដានការអភិវឌ្ឍរបស់សិស្ស', 'Student assessment and learning progress monitoring']
+    ]
+  },
+  {
+    d: ['២០១៦', '2016'],
+    t: ['មធ្យមសិក្សាទុតិយភូមិ', 'High School Education'],
+    o: [
+      'វិទ្យាល័យសូរាម្រិត ខេត្តកំពង់ឆ្នាំង',
+      'Soramarit High School, Kampong Chhnang, Cambodia'
+    ],
+    p: [
+      ['បានបញ្ចប់ការសិក្សាមធ្យមសិក្សាទុតិយភូមិនៅឆ្នាំ២០១៦', 'Completed high school education in 2016']
+    ]
+  }
+];
 
 export const experience = [
   { now: true, d: ['តុលា ២០២៦ – បច្ចុប្បន្ន', 'Oct 2026 – Present'], t: ['គ្រូបង្រៀន និងជំនួយការ IT', 'Teacher and IT Support'], o: ['សាលាបឋមសិក្សាទួលពង្រ', 'Tuol Pongror Primary School'],
